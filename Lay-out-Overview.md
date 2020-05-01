@@ -17,7 +17,7 @@ The lay-out of the output of the CDA.xsl follows the same outlines for every CDA
 </td>
 </tr>
 <tr>
-<td>div element with id <i>documentbody</i> containing the nonXMLBody or structuredBody contents. Each section has a header tag starting from 3 (&lt;h3&gt;). Subsections go to (&lt;h4&gt;) etc. From any section the following things are rendered:
+<td>div element with id <i>documentbody</i> containing the nonXMLBody or structuredBody contents. Each section has a header tag starting from 3 (&lt;h3&gt;). Sub sections go to (&lt;h4&gt;) etc. From any section the following things are rendered:
 
 * Title
 * Code
