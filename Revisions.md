@@ -1,5 +1,3 @@
-# Revisions
-
 ## 05/01/2020, AH, v4.0.2 beta 4
   * Improved performance of label retrieval by using xsl:key
   * Improved graceful fallback for label retrieval when default language is not en-us
