@@ -1,7 +1,4 @@
-Welcome to the CDA R2 StyleSheet wiki
-
-**Version**: 4.0.2 beta 4
-
+# Welcome to the CDA R2 StyleSheet wiki
 **Maintained by**: HL7 Structured Documents Work Group
 
 ## Intro
