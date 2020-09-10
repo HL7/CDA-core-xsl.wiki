@@ -1,5 +1,6 @@
 ## 09/10/2020, AH, v4.0.2 beta 6
   * Reimplemented the security mitigation from beta 5 by allowing all Base64 mimetypes in the iframe again but adding [the sandbox attribute](https://www.w3schools.com/tags/att_iframe_sandbox.asp) to avoid opening too much for what that iframe can do.
+  * Add IE 9 or up check to iframe. If not IE or below 9: warn user
 ## 09/09/2020, AH, v4.0.2 beta 5
   * Add security mitigation for base64 encoded contents to only render in case of application/pdf. Before this patch any Base64 encoded contents would be rendered in an iframe regardless of its mimetype. This left the door open for 'active' contents like text/html with embedded javascript to do potentially malicious things.
 ## 05/01/2020, AH, v4.0.2 beta 4
