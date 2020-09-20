@@ -1,3 +1,7 @@
+## 09/20/2020, AH, v4.0.2 beta 8
+  * Update check now includes lte IE 9 instead of lt IE 9 so we also cover Internet Explorer 9 itself.
+## 09/10/2020, AH, v4.0.2 beta 7
+  * Add IE 9 or up check to iframe. If not IE or below 9: warn user
 ## 09/10/2020, AH, v4.0.2 beta 6
   * Reimplemented the security mitigation from beta 5 by allowing all Base64 mimetypes in the iframe again but adding [the sandbox attribute](https://www.w3schools.com/tags/att_iframe_sandbox.asp) to avoid opening too much for what that iframe can do.
   * Add IE 9 or up check to iframe. If not IE or below 9: warn user
