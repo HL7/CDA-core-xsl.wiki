@@ -1,3 +1,8 @@
+## 09/23/2020, AH, v4.0.2 beta 9
+  * Improved HTML conditionals for IE 9 and below versus up
+  * Eliminated use of exslt:node-set thus restoring IE 11 and below compatibility. This required externalizing a lookup table for combinations of NarrativeBlock elements/attributes as part of the security mechanism. The file this table was externalized into is cda_narrativeblock.xml
+  * Retested against Microsoft Internet Explorer 9, 10, 11, Microsoft Edge (before and after move to chromium), Google Chrome, Firefox, Safari
+    * There is one issue left with IE 10 and 11: See [issue#5](../issues/5)
 ## 09/20/2020, AH, v4.0.2 beta 8
   * Update check now includes lte IE 9 instead of lt IE 9 so we also cover Internet Explorer 9 itself.
 ## 09/10/2020, AH, v4.0.2 beta 7
