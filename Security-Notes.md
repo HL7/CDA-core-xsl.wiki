@@ -1,5 +1,3 @@
-**Security Notices**
-
 This page holds security related notices.
 
 **2020-09-23 Concerns versions 4.0.0-4.0.2 beta 7**
