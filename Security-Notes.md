@@ -2,7 +2,7 @@
 
 This page holds security related notices.
 
-**2020-09-23 Concerns versions 4.0.0-4.0.1**
+**2020-09-23 Concerns versions 4.0.0-4.0.2 beta 7**
 
 In version 4.0.0, May 2018, a change was introduced where embedded base64 content was rendered in an iframe without an active sandbox. Before this version only base64 PDF content was allowed to do this. When an iframe is not sandboxed, it is possible that maliciously crafted base64 contents impose a security risk.
 
