@@ -1,3 +1,7 @@
+## 05/25/2021, AH, v4.0.2 beta 11
+  * [Issue#6](https://github.com/HL7/cda-core-xsl/issues/6) Fixed java NullPointerException (NPE) deriving from Xalans interpretation of global variables when used in translate() functions
+## 09/24/2020, AH, v4.0.2 beta 10
+  * Further improved security updates for PDF and IE
 ## 09/23/2020, AH, v4.0.2 beta 9
   * Improved HTML conditionals for IE 9 and below versus up
   * Eliminated use of exslt:node-set thus restoring IE 11 and below compatibility. This required externalizing a lookup table for combinations of NarrativeBlock elements/attributes as part of the security mechanism. The file this table was externalized into is cda_narrativeblock.xml
