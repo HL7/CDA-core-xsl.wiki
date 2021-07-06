@@ -1,3 +1,5 @@
+## 07/06/2021, AH/MS, v4.1.0 alpha 1
+  * This alpha release adds [USCDI v1](https://www.healthit.gov/isa/uscdi-data-class/provenance#uscdi-v1) rendering support. Its main purpose to collect feedback at [C-CDA IAT](https://confluence.hl7.org/pages/viewpage.action?pageId=5996832), but feedback through issues here is welcome too. See [documentation](https://github.com/HL7/cda-core-xsl/tree/features/USCDI#about-this-branch) for more information.
 ## 05/25/2021, AH, v4.0.2 beta 11
   * [Issue#6](https://github.com/HL7/cda-core-xsl/issues/6) Fixed java NullPointerException (NPE) deriving from Xalans interpretation of global variables when used in translate() functions
 ## 09/24/2020, AH, v4.0.2 beta 10
