@@ -1,5 +1,7 @@
 **Maintained by**: HL7 Structured Documents Work Group
 
+Quick Links: [Manual](/HL7/cda-core-xsl#manual) - [Localization](/HL7/cda-core-xsl#localization) - [Parameters](/HL7/cda-core-xsl#parameters) - [Wiki](/HL7/cda-core-xsl/wiki) - [Release Notes](Revisions) - **[Security Notes](Security-Notes)**
+
 ## Intro
 Provides general purpose display of CDA release 2.0 and 2.1 (Specification: ANSI/HL7 CDAR2) and CDA release 3 (Specification was pulled after ballot) documents. It may also be a starting point for people interested in extending the display. This stylesheet displays all section content, but does not try to render each and every header attribute. For header attributes it tries to be smart in displaying essentials, which is still a lot.
 
