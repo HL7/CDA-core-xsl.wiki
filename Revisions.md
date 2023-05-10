@@ -1,6 +1,6 @@
 ## 10/05/2023, AH/MS, v4.1.0 alpha 2
   * Adds French (fr-fr) as supported language
-  * Fixes a string in Dutch (nl-nl) - see [issue #13](https://github.com/HL7/CDA-core-xsl/issues/13)
+  * [Issue#13](https://github.com/HL7/CDA-core-xsl/issues/13) Fixes a string in Dutch (nl-nl)
 ## 07/06/2021, AH/MS, v4.1.0 alpha 1
   * This alpha release adds [USCDI v1](https://www.healthit.gov/isa/uscdi-data-class/provenance#uscdi-v1) rendering support. Its main purpose is to collect feedback at [C-CDA IAT](https://confluence.hl7.org/pages/viewpage.action?pageId=5996832), but feedback through issues here is welcome too. See [documentation](https://github.com/HL7/cda-core-xsl/tree/features/USCDI#about-this-branch) for more information.
 ## 05/25/2021, AH, v4.0.2 beta 11
