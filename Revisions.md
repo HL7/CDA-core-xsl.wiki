@@ -1,4 +1,4 @@
-## 10/05-2023, AH/MS, v4.1.0 alpha 2
+## 10/05/2023, AH/MS, v4.1.0 alpha 2
   * Adds French (fr-fr) as supported language
   * Fixes a string in Dutch (nl-nl) - see [issue #13](https://github.com/HL7/CDA-core-xsl/issues/13)
 ## 07/06/2021, AH/MS, v4.1.0 alpha 1
