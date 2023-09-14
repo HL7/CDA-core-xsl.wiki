@@ -1,4 +1,7 @@
-## 10/05/2023, AH/MS, v4.1.0 alpha 2
+## 09/14/2023, AH/MS, v4.1.0-beta.1
+  * [Issue#18](https://github.com/HL7/CDA-core-xsl/issues/21) Adds support for ClinicalDocument.sdtc:statusCode
+  * [Issue#15](https://github.com/HL7/CDA-core-xsl/issues/15) Add support for reordering of section display
+## 05/10/2023, AH/MS, v4.1.0 alpha 2
   * Adds French (fr-fr) as supported language
   * [Issue#13](https://github.com/HL7/CDA-core-xsl/issues/13) Fixes a string in Dutch (nl-nl)
 ## 07/06/2021, AH/MS, v4.1.0 alpha 1
