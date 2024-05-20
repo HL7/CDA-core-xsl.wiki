@@ -1,4 +1,4 @@
-## 05/19/2024, AH/BF, v4.1.0-beta.2
+## 05/20/2024, AH/BF, v4.1.0-beta.2
   * [Issue#25](https://github.com/HL7/CDA-core-xsl/issues/25) Fix iframe rendering like pdf so trailing information is rendering
 ## 09/14/2023, AH/MS, v4.1.0-beta.1
   * [Issue#18](https://github.com/HL7/CDA-core-xsl/issues/21) Adds support for ClinicalDocument.sdtc:statusCode
